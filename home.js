@@ -36,7 +36,7 @@ const T = {
     hoanEntryTitle: "法律の見直し条項 — 期限と検討状況",
     hoanEntryDesc: "附則の「施行後◯年を目途に検討」という見直し条項を、施行日から算出した期限順に並べる。",
     hoanEntryNote: (total, due) => `${total}件中、期限到来・未確認 ${due}件`,
-    nextUpdate: "次回更新予定: 2026年12月頃(令和7年度 国民経済計算年次推計・令和9年度予算案)",
+    nextUpdate: "次回更新予定: 2027年1月頃(令和9年度 政府経済見通しの閣議決定)",
   },
   en: {
     tag: "FORECAST × ACTUAL",
@@ -70,7 +70,7 @@ const T = {
     hoanEntryTitle: "Statutory review clauses — deadlines and status",
     hoanEntryDesc: 'A review clause in supplementary provisions — "review to be considered around N years after enforcement" — ordered by the deadline calculated from the enforcement date.',
     hoanEntryNote: (total, due) => `${due} of ${total} laws past review deadline, unconfirmed`,
-    nextUpdate: "Next update: around Dec 2026 (FY2025 national accounts annual estimates / FY2027 budget)",
+    nextUpdate: "Next update: around Jan 2027 (Cabinet decision on the FY2027 government economic outlook)",
   },
 };
 

@@ -23,8 +23,7 @@ data/fertility_*.csv とは別ファイルで、指標としても別ページ(/
   総人口831.001千人 - 日本人813.120千人 = 17.9千人(2.2%)。
 
 ■ 実績側 — 厚生労働省「人口動態統計」第2表 人口動態総覧の年次推移
-  1980〜2024年は令和6年(2024)確定数の統計表、2025年は令和7年(2025)
-  月報年計(概数)の統計表から読む。どちらも同じ第2表(第1表)で、
+  1980〜2025年を令和7年(2025)確定数の統計表 第2表から読む。
   「日本における日本人」について。
 
 ■ 1992年推計だけ原本がスキャンPDFで、機械的に読めない
@@ -159,22 +158,15 @@ V1992_ROWS = [
 
 # ── 実績側 ────────────────────────────────────────────────────────────────
 ACTUAL_CONFIRMED = {
-    "url": f"{MHLW}/toukei/saikin/hw/jinkou/kakutei24/xls/16_hyoR06.xlsx",
-    # 第2表は年代でシートが4枚に割れていて、1960年以降は③(①は1899〜1959年)
-    "sheet": "第２表③",
-    "years": (1980, 2024),
+    "url": f"{MHLW}/toukei/saikin/hw/jinkou/kakutei25/xls/07_hyoR07.xlsx",
+    # 第2表は年代でシートが割れていて、1970年以降は②
+    "sheet": "第２表②",
+    "years": (1980, 2025),
     "note": "",
 }
-ACTUAL_PRELIM = {
-    "url": f"{MHLW}/toukei/saikin/hw/jinkou/geppo/nengai25/xls/R7toukeihyou.xlsx",
-    "sheet": "第1表",
-    "years": (2025, 2025),
-    "note": (
-        "[実績]厚生労働省「令和7(2025)年 人口動態統計月報年計(概数)の概況」統計表 第1表より。"
-        "確定数ではなく概数の段階の値で、例年9月公表の確定数で改定される見込み"
-    ),
-}
-ACTUAL_HEAD_NOTE = "[実績]厚生労働省「令和6(2024)年 人口動態統計(確定数)の概況」統計表 第2表より。日本における日本人について"
+# 概数(6月公表)の段階では、最新年だけ月報年計を指す設定を足す(令和7年分は確定数に置き換えた)。
+ACTUAL_PRELIM = None
+ACTUAL_HEAD_NOTE = "[実績]厚生労働省「令和7(2025)年 人口動態統計(確定数)の概況」統計表 第2表より。日本における日本人について"
 
 
 def fetch(url):
@@ -354,6 +346,8 @@ def build_forecast():
 def build_actual():
     rows = []
     for cfg, head_note in ((ACTUAL_CONFIRMED, ACTUAL_HEAD_NOTE), (ACTUAL_PRELIM, None)):
+        if cfg is None:
+            continue
         data = read_actual(fetch(cfg["url"]), cfg["sheet"])
         lo, hi = cfg["years"]
         got = [y for y in sorted(data) if lo <= y <= hi]

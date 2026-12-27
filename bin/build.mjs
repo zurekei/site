@@ -123,7 +123,7 @@ function hreflangTags(pair) {
 }
 
 // style.css / chart.js のキャッシュバスター。ページ側の ?v= と揃える。
-const ASSET_V = "20261027";
+const ASSET_V = "20261228";
 
 const read = (f) => fs.readFileSync(path.join(SITE_DIR, f), "utf8");
 
@@ -4289,7 +4289,7 @@ const CSV_COLUMNS = {
     actual_source_url: "text",
     notes: "text",
   },
-  // 展望レポートの段階2: 4月号だけに絞らない全号(2000-10〜2026-07、74号)の
+  // 展望レポートの段階2: 4月号だけに絞らない全号(2000-10〜2026-10、75号)の
   // 大勢見通しを収録した生データ。boj_outlook_real/cpi.csv(段階1)が「年度ごとに
   // 1つの値」を切り出しているのに対し、こちらは「1つの年度がどう見通されて
   // きたか」を issue(号)ごとに並べる側。/boj-outlook-vintages ページの収束図・

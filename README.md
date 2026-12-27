@@ -26,7 +26,7 @@
 - 見通しの名目(FY1989〜FY1997): 財務省財務総合政策研究所『平成財政史 平成元〜12年度』第1巻の本文記述より収集。経済演説が名目にふれていないため、閣議決定された経済見通しを引用している同書の記述を採った。行ごとの `forecast_source_url` の `名目:` 部分を参照。FY1989〜FY1993はGNP、FY1994〜FY1997はGDPベース
 - 実績:
   - FY1981〜FY1994: 2015年基準・簡易遡及の参考系列(内閣府ESRI、令和3年12月8日公表) — https://www.esri.cao.go.jp/jp/sna/data/data_list/h27_retroactive/
-  - FY1995〜FY2024: 2020年基準・2008SNA・2024年度国民経済計算年次推計(正式系列) — https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/2024_kaku_top.html
+  - FY1995〜FY2025: 2020年基準・2008SNA・2025年度国民経済計算年次推計(正式系列) — https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2025/2025_kaku_top.html
 
 ## 既知の注意点
 

@@ -44,4 +44,4 @@ year,actual_tfr,source_url,notes
 2022,1.26,https://www.ipss.go.jp/syoushika/tohkei/Data/Popular2024/T04-03.htm,
 2023,1.20,https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei24/dl/03_h1.pdf,
 2024,1.15,https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei24/dl/03_h1.pdf,
-2025,1.14,https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/nengai25/dl/gaikyouR7.pdf,[実績]厚生労働省「令和7(2025)年 人口動態統計月報年計(概数)の概況」(2026年6月3日公表)より。確定数ではなく概数の段階の値。同資料の注記に「令和７年確定数における合計特殊出生率は、今後総務省から公表される「令和７年国勢調査」の人口を用いて改めて計算するため、変動する場合がある」とあり、確定数(例年9月公表)で改定される見込み。
+2025,1.14,https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/dl/05_gaikyouR07.pdf,

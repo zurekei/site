@@ -405,3 +405,9 @@ issue,issue_kind,restated_from,target_fiscal_year,real_low,real_high,real_median
 2026-07,restated,2026-04,2026,0.4,0.7,0.5,2.8,3.0,2.8,,,,https://www.boj.or.jp/mopo/outlook/gor2607a.pdf,コアコア(除く生鮮食品・エネルギー): 2.5〜2.7 <2.6>
 2026-07,restated,2026-04,2027,0.6,0.8,0.7,2.3,2.4,2.3,,,,https://www.boj.or.jp/mopo/outlook/gor2607a.pdf,コアコア(除く生鮮食品・エネルギー): 2.6〜2.7 <2.6>
 2026-07,restated,2026-04,2028,0.7,0.8,0.8,2.0,2.2,2.0,,,,https://www.boj.or.jp/mopo/outlook/gor2607a.pdf,コアコア(除く生鮮食品・エネルギー): 2.1〜2.4 <2.2>
+2026-10,main,,2026,0.7,0.8,0.7,2.4,2.6,2.5,,,,https://www.boj.or.jp/mopo/outlook/gor2610a.pdf,コアコア(除く生鮮食品・エネルギー): 2.4〜2.5 <2.4>
+2026-10,main,,2027,0.6,0.8,0.7,2.4,2.7,2.6,,,,https://www.boj.or.jp/mopo/outlook/gor2610a.pdf,コアコア(除く生鮮食品・エネルギー): 2.4〜2.7 <2.7>。飲食料品の消費税率引き下げは本見通しに未織り込み(9月の税制改正大綱どおり全品目に適用された場合、2027年度のCPI前年比を-1.3%pt程度押し下げと機械的に試算)
+2026-10,main,,2028,0.7,0.9,0.8,2.0,2.1,2.0,,,,https://www.boj.or.jp/mopo/outlook/gor2610a.pdf,コアコア(除く生鮮食品・エネルギー): 2.2〜2.4 <2.3>
+2026-10,restated,2026-07,2026,0.6,0.7,0.6,2.3,2.7,2.5,,,,https://www.boj.or.jp/mopo/outlook/gor2610a.pdf,コアコア(除く生鮮食品・エネルギー): 2.3〜2.6 <2.5>
+2026-10,restated,2026-07,2027,0.7,0.8,0.8,2.2,2.5,2.4,,,,https://www.boj.or.jp/mopo/outlook/gor2610a.pdf,コアコア(除く生鮮食品・エネルギー): 2.2〜2.7 <2.6>
+2026-10,restated,2026-07,2028,0.7,0.8,0.8,2.0,2.2,2.0,,,,https://www.boj.or.jp/mopo/outlook/gor2610a.pdf,コアコア(除く生鮮食品・エネルギー): 2.1〜2.3 <2.2>
